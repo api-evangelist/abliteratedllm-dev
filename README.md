@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AbliteratedLLM is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://abliteratedllm.dev/
+AbliteratedLLM provides open-weight large language models, including GLM-5.3 Flash, GLM-5.3 Cyber, and Kimi K3.1 Pro, offering OpenAI‑compatible and Anthropic‑compatible APIs. The service operates without KYC, stores no prompts, and accepts cryptocurrency payments. It targets developers seeking high‑performance, privacy‑focused AI models with flexible pricing and no user registration hurdles.
+
+**Areas:** Company · AI · Large Language Model · OpenAI Compatible · Cryptocurrency
+
+## AbliteratedLLM on APIs.io
+
+Everything profiled for AbliteratedLLM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/abliteratedllm-dev/](https://apis.io/providers/abliteratedllm-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [AbliteratedLLM Account API](https://apis.io/apis/abliteratedllm-dev/abliteratedllm-dev-account-api/) — Account balance, credit usage, and the calling key's spend caps and rate limits.
+- [AbliteratedLLM Anthropic Compatible API](https://apis.io/apis/abliteratedllm-dev/abliteratedllm-dev-anthropic-compatible-api/) — Anthropic Messages and token counting APIs.
+- [AbliteratedLLM Models API](https://apis.io/apis/abliteratedllm-dev/abliteratedllm-dev-models-api/) — The model catalog with prices, limits and capabilities.
+- [AbliteratedLLM Open AI Compatible API](https://apis.io/apis/abliteratedllm-dev/abliteratedllm-dev-openai-compatible-api/) — OpenAI Chat Completions, (stateless) Responses and legacy Completions APIs.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AbliteratedLLM Agentic Access](https://apis.io/agentic-access/abliteratedllm-dev/abliteratedllm-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Balance](https://apis.io/schemas/abliteratedllm-dev/abliteratedllm-dev-balance/)
+- [ChatCompletionRequest](https://apis.io/schemas/abliteratedllm-dev/abliteratedllm-dev-chat-completion-request/)
+- [MessagesRequest](https://apis.io/schemas/abliteratedllm-dev/abliteratedllm-dev-messages-request/)
+- [Model](https://apis.io/schemas/abliteratedllm-dev/abliteratedllm-dev-model/)
+- [ModelList](https://apis.io/schemas/abliteratedllm-dev/abliteratedllm-dev-model-list/)
+- [ResponsesRequest](https://apis.io/schemas/abliteratedllm-dev/abliteratedllm-dev-responses-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Abliteratedllm Dev Context](https://apis.io/jsonld/abliteratedllm-dev/abliteratedllm-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AbliteratedLLM API Rules](https://apis.io/rules/abliteratedllm-dev/abliteratedllm-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AbliteratedLLM Authentication](https://apis.io/security/abliteratedllm-dev/abliteratedllm-dev-authentication/)
+- [AbliteratedLLM Domain Security](https://apis.io/security/abliteratedllm-dev/abliteratedllm-dev-domain-security/)
+- [AbliteratedLLM Vulnerability Disclosure](https://apis.io/security/abliteratedllm-dev/abliteratedllm-dev-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [AbliteratedLLM Rate Limits](https://apis.io/rate-limits/abliteratedllm-dev/abliteratedllm-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://abliteratedllm.dev/)
+- [API reference](https://abliteratedllm.dev/docs)
+- [Pricing](https://abliteratedllm.dev/pricing)
+- [Terms of service](https://abliteratedllm.dev/terms)
+- [Privacy policy](https://abliteratedllm.dev/privacy)
+- [GitHub](https://github.com/abliteratedllm)
+- [Status](https://abliteratedllm.dev/status)
+
+## API Evangelist rating
+
+**Kin Score 58.2** — strong · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 70.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 54.3 |
+| Developer ergonomics | 31.9 |
+| Access clarity | 36.2 |
+
+**Agent readiness 42.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | full |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 30.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/abliteratedllm-dev/](https://apis.io/providers/abliteratedllm-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AbliteratedLLM: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/abliteratedllm-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
